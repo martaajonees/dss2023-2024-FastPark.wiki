@@ -5,7 +5,7 @@ Fast Park es una plataforma software para la gestión integral de aparcamientos 
 
 ####  Información del Proyecto
   - [Objetivos y requisitos de información](Objetivos-y-Requisitos-de-información)
-  - [Requisitos funcionales](Requisitos-del-funcionales)
+  - [Requisitos funcionales](Requisitos-funcionales)
 #### Documentación
   * [Diagrama de Clases](Diagrama-de-clases)
   * [Diagrama de Secuencia](pagina_secuencia.md)
