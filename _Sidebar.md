@@ -1,5 +1,6 @@
 ####  Información del Proyecto
   - [Objetivos y requisitos de información](Objetivos-y-Requisitos-de-información)
+ - [Requisitos funcionales](Requisitos-funcionales)
 --------------------------------------------------
 #### Documentación
   * [Diagrama de Clases](Diagrama-de-clases)
