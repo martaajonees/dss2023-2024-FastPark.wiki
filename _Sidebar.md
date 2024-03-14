@@ -1,5 +1,5 @@
 ####  Información del Proyecto
-  - [Requisitos del Sistema](Requisitos-del-sistema)
+  - [Objetivos y requisitos del Sistema](Requisitos-del-sistema)
 --------------------------------------------------
 #### Documentación
   * [Diagrama de Clases](Diagrama-de-clases)
