@@ -9,6 +9,13 @@
 </p>
 <p align="center">Figura 2. Diagrama de Subsistema de Gestión de Acceso</p>
 
+<p align="center">
+  <img src="https://github.com/martaajonees/dss2023-2024-FastPark/assets/100365874/1d89d19f-59b6-4b95-a95b-c02510038503" alt="Descripción opcional de la imagen">
+</p>
+<p align="center">Figura 3. Diagrama de Subsistema de Gestión de Pagos</p>
+
+
+
 # Casos de uso
 ### 1. Gestión de Accesos
 **Actores principales**: Sistema, Cliente.
