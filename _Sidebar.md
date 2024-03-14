@@ -1,5 +1,5 @@
 ####  Información del Proyecto
-  - [Requisitos del Software](pagina_requisitos.md)
+  - [Requisitos del Software](Requisitos-del-sistema)
 --------------------------------------------------
 #### Documentación
   * [Diagrama de Clases](Diagrama-de-clases)
