@@ -9,12 +9,21 @@
 </p>
 <p align="center">Figura 2. Diagrama de Subsistema de Gestión de Acceso</p>
 
+
 <p align="center">
-  <img src="https://github.com/martaajonees/dss2023-2024-FastPark/assets/100365874/1d89d19f-59b6-4b95-a95b-c02510038503" alt="Descripción opcional de la imagen">
+  <img src="https://github.com/martaajonees/dss2023-2024-FastPark/assets/100365874/dfc65029-74e8-4ca6-b2c1-4cd3cb34bfba" alt="Descripción opcional de la imagen">
 </p>
 <p align="center">Figura 3. Diagrama de Subsistema de Gestión de Pagos</p>
 
+<p align="center">
+  <img src="https://github.com/martaajonees/dss2023-2024-FastPark/assets/100365874/b866e1cc-374e-4684-93e3-5c4407963318" alt="Descripción opcional de la imagen">
+</p>
+<p align="center">Figura 4. Diagrama de Subsistema de Gestión de Bonos</p>
 
+<p align="center">
+  <img src="https://github.com/martaajonees/dss2023-2024-FastPark/assets/100365874/581fd69d-7c9f-43e7-85fc-f19f35861a1e" alt="Descripción opcional de la imagen">
+</p>
+<p align="center">Figura 5. Diagrama de Subsistema de Gestión de Informes</p>
 
 # Casos de uso
 ### 1. Gestión de Accesos
