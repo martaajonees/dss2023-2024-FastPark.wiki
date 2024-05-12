@@ -1,0 +1,18 @@
+# Decisiones de Diseño e Implementación
+
+## Patrón Strategy para los Pagos
+
+Para gestionar los diferentes tipos de pagos en la aplicación, se ha aplicado el patrón de diseño Strategy. Este patrón permite definir una familia de algoritmos, encapsular cada uno de ellos y hacerlos intercambiables. En el contexto de nuestra aplicación, cada estrategia de pago representa un método de procesamiento de pagos, como tarjeta de crédito, efectivo, etc. Esto proporciona flexibilidad y extensibilidad al sistema, ya que nuevos métodos de pago pueden ser fácilmente agregados o modificados sin afectar el código existente.
+
+## Uso de Optionals
+Para manejar los casos en los que un valor puede estar presente o ausente, se ha utilizado el tipo Optional de Java. Los Optionals nos permiten expresar explícitamente la posibilidad de que un valor pueda ser nulo, lo que mejora la legibilidad y la seguridad del código. Además, al utilizar Optionals, se fomenta una programación más defensiva al obligar al desarrollador a manejar explícitamente los casos en los que un valor puede estar ausente.
+
+## Patrón Strategy para los Tipos de Bonos
+Similar al uso del patrón Strategy para los pagos, se ha aplicado el mismo patrón para los tipos de bonos en la aplicación. Esto permite definir diferentes estrategias para el cálculo y aplicación de bonos, como bonos mensuales, semanales, trimestrales, etc. Al utilizar el patrón Strategy, cada tipo de bono se encapsula en su propia estrategia, lo que facilita la gestión y extensión de los diferentes tipos de bonos en el sistema.
+
+## Función Intermedia entre el Core y Spring Boot llamada ComponenteJPA
+Para separar las responsabilidades entre el núcleo de la aplicación y el framework Spring Boot, se ha creado una función intermedia llamada ComponenteJPA. Esta función actúa como una capa de abstracción entre el núcleo de la aplicación y las operaciones específicas de persistencia proporcionadas por Spring Boot, como el acceso a bases de datos a través de JPA. Esta separación de preocupaciones mejora la modularidad y la mantenibilidad del sistema, ya que permite que el núcleo de la aplicación sea independiente de los detalles de implementación específicos de Spring Boot.
+
+## Uso de List en lugar de ArrayList
+Se ha tomado la decisión de utilizar la interfaz List en lugar de la clase ArrayList para la gestión de colecciones en ciertas partes del código. Esta decisión se basa en el principio de diseño "Programar para una interfaz, no para una implementación". Utilizar la interfaz List en lugar de la clase ArrayList proporciona flexibilidad y facilita el cambio de implementación en el futuro si es necesario. Además, el código es más legible y mantenible al enfocarse en la funcionalidad proporcionada por la interfaz en lugar de los detalles de la implementación específica.
+
