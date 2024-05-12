@@ -3,6 +3,7 @@
  - [Requisitos funcionales](Requisitos-funcionales)
 --------------------------------------------------
 #### Documentación
+  * [Decisiones tomadas](decisiones.md)
   * [Diagrama de Clases](Diagrama-de-clases)
   * [Diagrama de Secuencia](pagina_secuencia.md)
    * [Decisiones de Diseño (MADR)](pagina_decisiones.md)
