@@ -16,3 +16,8 @@ Para separar las responsabilidades entre el núcleo de la aplicación y el frame
 ## Uso de List en lugar de ArrayList
 Se ha tomado la decisión de utilizar la interfaz List en lugar de la clase ArrayList para la gestión de colecciones en ciertas partes del código. Esta decisión se basa en el principio de diseño "Programar para una interfaz, no para una implementación". Utilizar la interfaz List en lugar de la clase ArrayList proporciona flexibilidad y facilita el cambio de implementación en el futuro si es necesario. Además, el código es más legible y mantenible al enfocarse en la funcionalidad proporcionada por la interfaz en lugar de los detalles de la implementación específica.
 
+## Repositorios Vehiculos y Registros
+Se ha creado un repositorio llamado "vehiculos" para almacenar los vehículos actuales que se encuentran en el parking. Este repositorio proporciona una forma de acceder y gestionar la información de los vehículos que están actualmente estacionados.
+
+Además, se ha creado otro repositorio llamado "registros" para almacenar informes de todos los vehículos que han entrado y salido del parking en algún momento. Este repositorio registra información detallada sobre la entrada y salida de cada vehículo, lo que facilita el seguimiento y la generación de informes sobre la actividad del parking.
+
