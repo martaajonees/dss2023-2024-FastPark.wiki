@@ -1,4 +1,4 @@
-# Decisiones de Diseño e Implementación
+# Decisiones de Diseño (MADR)
 
 ## Patrón Strategy para los Pagos
 
