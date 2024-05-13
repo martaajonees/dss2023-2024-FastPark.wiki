@@ -21,3 +21,8 @@ Se ha creado un repositorio llamado "vehiculos" para almacenar los vehículos ac
 
 Además, se ha creado otro repositorio llamado "registros" para almacenar informes de todos los vehículos que han entrado y salido del parking en algún momento. Este repositorio registra información detallada sobre la entrada y salida de cada vehículo, lo que facilita el seguimiento y la generación de informes sobre la actividad del parking.
 
+## Introducción de la Clase Periodo para manejar las fechas de caducidad de los Bonos
+Se ha introducido la clase Periodo para manejar las distintas fechas de caducidad de los bonos en la aplicación. Anteriormente, los bonos se dividían en diferentes tipos (Anual, Mensual, Semestral, Trimestral), lo que podía generar una estructura de código rígida y propensa a cambios. 
+
+Mediante la introducción de la clase Periodo, se ha mejorado la cohesión y la modularidad del sistema, reduciendo el acoplamiento entre las clases. Esto permite una mayor flexibilidad para manejar diferentes períodos de caducidad y simplifica la lógica de negocio relacionada con los bonos. Esto es una aplicación del principio de Responsabilidad Única (SRP), ya que la clase Periodo tiene la responsabilidad única de manejar las fechas de caducidad de los bonos, lo que mejora la cohesión y facilita el mantenimiento del código.
+
