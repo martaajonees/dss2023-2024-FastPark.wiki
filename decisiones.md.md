@@ -7,9 +7,6 @@ Para gestionar los diferentes tipos de pagos en la aplicación, se ha aplicado e
 ## Uso de Optionals
 Para manejar los casos en los que un valor puede estar presente o ausente, se ha utilizado el tipo Optional de Java. Los Optionals nos permiten expresar explícitamente la posibilidad de que un valor pueda ser nulo, lo que mejora la legibilidad y la seguridad del código. Además, al utilizar Optionals, se fomenta una programación más defensiva al obligar al desarrollador a manejar explícitamente los casos en los que un valor puede estar ausente.
 
-## Patrón Strategy para los Tipos de Bonos
-Similar al uso del patrón Strategy para los pagos, se ha aplicado el mismo patrón para los tipos de bonos en la aplicación. Esto permite definir diferentes estrategias para el cálculo y aplicación de bonos, como bonos mensuales, semanales, trimestrales, etc. Al utilizar el patrón Strategy, cada tipo de bono se encapsula en su propia estrategia, lo que facilita la gestión y extensión de los diferentes tipos de bonos en el sistema.
-
 ## Función Intermedia entre el Core y Spring Boot llamada ComponenteJPA
 Para separar las responsabilidades entre el núcleo de la aplicación y el framework Spring Boot, se ha creado una función intermedia llamada ComponenteJPA. Esta función actúa como una capa de abstracción entre el núcleo de la aplicación y las operaciones específicas de persistencia proporcionadas por Spring Boot, como el acceso a bases de datos a través de JPA. Esta separación de preocupaciones mejora la modularidad y la mantenibilidad del sistema, ya que permite que el núcleo de la aplicación sea independiente de los detalles de implementación específicos de Spring Boot.
 
@@ -25,4 +22,3 @@ Además, se ha creado otro repositorio llamado "registros" para almacenar inform
 Se ha introducido la clase Periodo para manejar las distintas fechas de caducidad de los bonos en la aplicación. Anteriormente, los bonos se dividían en diferentes tipos (Anual, Mensual, Semestral, Trimestral), lo que podía generar una estructura de código rígida y propensa a cambios. 
 
 Mediante la introducción de la clase Periodo, se ha mejorado la cohesión y la modularidad del sistema, reduciendo el acoplamiento entre las clases. Esto permite una mayor flexibilidad para manejar diferentes períodos de caducidad y simplifica la lógica de negocio relacionada con los bonos. Esto es una aplicación del principio de Responsabilidad Única (SRP), ya que la clase Periodo tiene la responsabilidad única de manejar las fechas de caducidad de los bonos, lo que mejora la cohesión y facilita el mantenimiento del código.
-
