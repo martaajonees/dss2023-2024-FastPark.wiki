@@ -23,5 +23,7 @@ Se ha introducido la clase Periodo para manejar las distintas fechas de caducida
 
 Mediante la introducción de la clase Periodo, se ha mejorado la cohesión y la modularidad del sistema, reduciendo el acoplamiento entre las clases. Esto permite una mayor flexibilidad para manejar diferentes períodos de caducidad y simplifica la lógica de negocio relacionada con los bonos. Esto es una aplicación del principio de Responsabilidad Única (SRP), ya que la clase Periodo tiene la responsabilidad única de manejar las fechas de caducidad de los bonos, lo que mejora la cohesión y facilita el mantenimiento del código.
 
-## Cambio de función entrada 
-El código tenía un fallo que era que cada vez que un vehículo entraba o salía se creaba y se destruía el propio vehículo. En esta nueva implementación, buscamos el vehículo en el historial para ver si existe y así tener que evitar crear una nueva instancia de vehículo. Buscando el Vehículo en el historial sería más eficiente y sería menos costoso. Además, un problema que acarreaba destruir el vehículo una vez que saliera es la pérdida del bono asociado al mismo si éste tuviera uno. Con esta solución el bono asociado no se perdería.
+## Optimización en el Proceso de Entrada y Salida de Vehículos
+El código tenía un fallo que era que cada vez que un vehículo entraba se creaba u nuevo vehículo por lo que podrían haber 3 instancias de vehículos con la misma matrícula algunos con bono y otros sin bonos que no estuvieran sincronizados. 
+
+En esta nueva implementación, buscamos el vehículo en el historial para ver si existe y así tener que evitar crear una nueva instancia de vehículo. Buscando el Vehículo en el vector de vehículos actuales en el parking sería más eficiente y sería menos costoso. Además, de esta manera no se perderían los bonos desde una entrada y salida a otra. Lo que es crucial para el buen comportamiento del sistema.
