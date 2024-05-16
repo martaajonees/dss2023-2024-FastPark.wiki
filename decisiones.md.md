@@ -22,3 +22,6 @@ Además, se ha creado otro repositorio llamado "registros" para almacenar inform
 Se ha introducido la clase Periodo para manejar las distintas fechas de caducidad de los bonos en la aplicación. Anteriormente, los bonos se dividían en diferentes tipos (Anual, Mensual, Semestral, Trimestral), lo que podía generar una estructura de código rígida y propensa a cambios. 
 
 Mediante la introducción de la clase Periodo, se ha mejorado la cohesión y la modularidad del sistema, reduciendo el acoplamiento entre las clases. Esto permite una mayor flexibilidad para manejar diferentes períodos de caducidad y simplifica la lógica de negocio relacionada con los bonos. Esto es una aplicación del principio de Responsabilidad Única (SRP), ya que la clase Periodo tiene la responsabilidad única de manejar las fechas de caducidad de los bonos, lo que mejora la cohesión y facilita el mantenimiento del código.
+
+## Cambio de función entrada 
+El código tenía un fallo que era que cada vez que un vehículo entraba o salía se creaba y destruía un vehícul. En esta nueva implementación, buscamos el vehículo del historial para evr si existe
