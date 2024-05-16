@@ -2,8 +2,7 @@
 
 ## Diagrama 1- Principal
 
-![image](https://github.com/martaajonees/dss2023-2024-FastPark/assets/100365874/47c8cd6c-3813-4136-8873-205e50aaeff5)
-
+![image](https://github.com/martaajonees/dss2023-2024-FastPark/assets/100365874/6d07405a-472f-4a24-a33e-05a447848da1)
 
 
 
