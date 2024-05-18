@@ -14,9 +14,9 @@ Para separar las responsabilidades entre el núcleo de la aplicación y el frame
 Se ha tomado la decisión de utilizar la interfaz List en lugar de la clase ArrayList para la gestión de colecciones en ciertas partes del código. Esta decisión se basa en el principio de diseño "Programar para una interfaz, no para una implementación". Utilizar la interfaz List en lugar de la clase ArrayList proporciona flexibilidad y facilita el cambio de implementación en el futuro si es necesario. Además, el código es más legible y mantenible al enfocarse en la funcionalidad proporcionada por la interfaz en lugar de los detalles de la implementación específica.
 
 ## Repositorios Vehiculos y Registros
-Se ha creado un repositorio llamado "vehiculos" para almacenar los vehículos actuales que se encuentran en el parking. Este repositorio proporciona una forma de acceder y gestionar la información de los vehículos que están actualmente estacionados.
+Se ha creado un repositorio llamado **VehiculoRepositorio** para almacenar los vehículos que se han registrado alguna vez en el parking. Te registras cada vez que entras o cada vez que compras un bono.
 
-Además, se ha creado otro repositorio llamado "registros" para almacenar informes de todos los vehículos que han entrado y salido del parking en algún momento. Este repositorio registra información detallada sobre la entrada y salida de cada vehículo, lo que facilita el seguimiento y la generación de informes sobre la actividad del parking.
+Además, se ha creado otro repositorio llamado **Registros** para almacenar informes de todos los vehículos que han entrado y salido del parking en algún momento. Este repositorio registra información detallada sobre la entrada y salida de cada vehículo, lo que facilita el seguimiento y la generación de informes sobre la actividad del parking.
 
 ## Introducción de la Clase Periodo para manejar las fechas de caducidad de los Bonos
 Se ha introducido la clase Periodo para manejar las distintas fechas de caducidad de los bonos en la aplicación. Anteriormente, los bonos se dividían en diferentes tipos (Anual, Mensual, Semestral, Trimestral), lo que podía generar una estructura de código rígida y propensa a cambios. 
