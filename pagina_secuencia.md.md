@@ -13,7 +13,10 @@
 ![image](https://github.com/martaajonees/dss2023-2024-FastPark/assets/100365874/35719cd3-5272-480a-8c0c-34c30ca05fdd)
 
 [Registrar Entrada](registrar_entrada.md)
+
 [Registrar Salida](registrar_salida.md)
+
+[Registrar Pago Estancia](registrar_pago.md)
 
 ## Registro Service
 
