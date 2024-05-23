@@ -18,6 +18,8 @@
 
 [Registrar Pago Estancia](registrar_pago.md)
 
+[Registrar Pago Bono](registrar_bono.md)
+
 ## Registro Service
 
 ![image](https://github.com/martaajonees/dss2023-2024-FastPark/assets/100365874/3548ae2a-87ae-428a-9ccd-1b738fa0de4f)
